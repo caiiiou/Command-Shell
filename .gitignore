@@ -1,0 +1,6 @@
+src/gsh
+*.o
+gsh.zip
+.DS_Store
+.vscode/
+.idea/
